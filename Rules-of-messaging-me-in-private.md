@@ -1,7 +1,7 @@
 These rules only applies only in non-contacts when messaging in private.
 Rules apply for my Telegram [@Muaath_5](https://t.me/Muaath_5)
 
-It's allowed to share and use this page anywhere.
+It's allowed to share and use this page anywhere, Shortened link of this page: `https://bit.ly/3oWdwpM`
 
 ## Conditions of messaging:
 - Send everything in one message
